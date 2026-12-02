@@ -1,6 +1,6 @@
 # ExpNo:10 Implementation of Classical Planning Algorithm
-# Name: Ashwin Kumar K S 
-# Register Number:212224040034
+# Name: Ramya G
+# Register Number: 212224220078
 # AIM:
 To solve Implementation of Classical Planning Algorithm using python.
 
